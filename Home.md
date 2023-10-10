@@ -4,7 +4,7 @@ php-lle is a proof of concept for crowd-sourcing the pronunciation of Welsh plac
 
 Learning and naming the places and features of the land in Wales can give us a greater connection with it. What if we could capture the names and nicknames of places big and small from the people who know them best?
 
-## How does it work
+## What does it do?
 
 Here are some features of a minimum viable product:
 
@@ -15,6 +15,8 @@ Here are some features of a minimum viable product:
 ## Features
 
 Unless we're going to provide people with logins, we'll need some good spam protection so that the application isn't filled with rubbish data. Google reCaptcha v3 might do this for us in a way which is as unobtrusive as possible.
+
+As far as possible we should have a bi-lingual user interface so that the application can be used in English and Welsh.
 
 ## Tech Stack
 
