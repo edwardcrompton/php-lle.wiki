@@ -19,3 +19,16 @@ lando start
 # List information about this app.
 lando info
 ```
+
+## Initialising Laravel with Sail
+
+I decided to experiment with Sail as it seems to be built explicitly for Laravel. 
+
+https://laravel.com/docs/10.x#getting-started-on-macos
+
+```
+curl -s "https://laravel.build/example-app" | bash
+```
+```
+cd example-app
+```
