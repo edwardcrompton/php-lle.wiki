@@ -1,3 +1,8 @@
+1. Clone this repository. E.g. `git clone git@github.com:edwardcrompton/php-lle.git`
+2. Start sail. `sail up -d`
+3. Install composer dependencies. `sail composer install`
+4. Run the database installation. `sail artisan migrate:fresh`
+
 ## Initialising Laravel with Lando
 
 https://docs.lando.dev/laravel/getting-started.html
