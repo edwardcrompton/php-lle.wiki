@@ -20,5 +20,5 @@ As far as possible we should have a bi-lingual user interface so that the applic
 
 ## Tech Stack
 
-* [Lando](https://docs.lando.dev/laravel/getting-started.html)
+* [Sail](https://laravel.com/docs/10.x/sail)
 * [Laravel](https://laravel.com/)
