@@ -1,3 +1,5 @@
+To set up the development environment, see [development environment setup](/wiki/Development-environment-setup) first.
+
 ## Record a clip
 
 - Go to `/audio/record`
